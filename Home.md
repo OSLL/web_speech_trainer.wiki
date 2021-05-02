@@ -1,7 +1,7 @@
 ### Запуск всего проекта
 ```
 docker-compose build
-docker-compose up
+APP_CONF=../app_conf/config.ini docker-compose up
 ```
 Дальше перейти на 127.0.0.1:5000
 
@@ -37,10 +37,13 @@ cd app
 ```
 и запустить 
 ```
-python3 -m web_speech_trainer
+python3 -m web_speech_trainer ../app_conf/config.ini
 ```
 
 Аналогично, в том числе по отдельности можно запустить отдельные компоненты, т.е., например
 ```
-python3 -m audio_processor
+python3 -m audio_processor ../app_conf/config.ini
 ```
+
+### Использование testing.ini
+Если используется конфиг testing.ini, то доступен роут /init/, который надо вызвать в самом начале, тогда можно пользоваться другими роутами без перехода в moodle
