@@ -7,6 +7,7 @@
 ## Клиентская часть
 - "Прямых" библиотек для отображения pptx на клиенте нет (есть viewerjs для odp, но это другой формат -> конвертация)
 - Перспективно выглядит https://github.com/won21kr/js-pptx, однако на данный момент `<script src="js-pptx.js"></script>  // will use browserify but right now not yet implemented`
+- Можно было бы использовать viewer от google (https://stackoverflow.com/questions/39246272/show-the-powerpoint-presentation-in-web-page-using-html/39246453#39246453), однако отображение в iframe не позволит управлять состоянием (например, переключать слайды из js-кода, поскольку презентация будет размещена на другом сайте)
 
 ### Возможные варианты
 #### Конвертация
