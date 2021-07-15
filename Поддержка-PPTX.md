@@ -6,6 +6,7 @@
 
 ## Клиентская часть
 - "Прямых" библиотек для отображения pptx на клиенте нет (есть viewerjs для odp, но это другой формат -> конвертация)
+- Перспективно выглядит https://github.com/won21kr/js-pptx, однако на данный момент `<script src="js-pptx.js"></script>  // will use browserify but right now not yet implemented`
 
 ### Возможные варианты
 #### Конвертация
